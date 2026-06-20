@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devananda Shymon Portfolio</title>
+
+```
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        scroll-behavior:smooth;
+    }
+
+    body{
+        font-family: 'Segoe UI', sans-serif;
+        background:black;
+        color:white;
+    }
+
+    nav{
+        position:fixed;
+        top:0;
+        width:100%;
+        background:rgba(0,0,0,0.95);
+        padding:20px;
+        text-align:center;
+        z-index:1000;
+        border-bottom:2px solid #8a2be2;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 20px;
+        font-weight:bold;
+        transition:0.3s;
+    }
+
+    nav a:hover{
+        color:#b266ff;
+    }
+
+    .hero{
+        min-height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        background:linear-gradient(135deg,#000000,#2b003f,#5e17eb);
+        padding:20px;
+    }
+
+    .hero h1{
+        font-size:4rem;
+        font-weight:900;
+        letter-spacing:3px;
+    }
+
+    .hero h2{
+        margin-top:15px;
+        font-size:1.4rem;
+        font-weight:bold;
+        max-width:900px;
+    }
+
+    .contact-btn{
+        margin-top:30px;
+        padding:15px 35px;
+        background:#8a2be2;
+        color:white;
+        text-decoration:none;
+        border-radius:30px;
+        font-weight:bold;
+        transition:0.3s;
+    }
+
+    .contact-btn:hover{
+        background:#b266ff;
+        transform:scale(1.05);
+    }
+
+    section{
+        padding:90px 10%;
+    }
+
+    h2{
+        color:#a855f7;
+        margin-bottom:20px;
+        font-size:2.2rem;
+    }
+
+    p{
+        font-size:1.1rem;
+        line-height:1.8;
+    }
+
+    .skills{
+        display:flex;
+        flex-wrap:wrap;
+        gap:15px;
+        margin-top:20px;
+    }
+
+    .skill{
+        background:#1a1a1a;
+        border:1px solid #8a2be2;
+        padding:15px 25px;
+        border-radius:10px;
+    }
+
+    .project-card{
+        background:#111;
+        border-left:4px solid #8a2be2;
+        padding:20px;
+        margin-bottom:15px;
+        border-radius:8px;
+    }
+
+    .education-box,
+    .contact-box{
+        background:#111;
+        padding:25px;
+        border-radius:10px;
+        border:1px solid #8a2be2;
+    }
+
+    footer{
+        text-align:center;
+        padding:25px;
+        border-top:1px solid #8a2be2;
+    }
+
+    @media(max-width:768px){
+        .hero h1{
+            font-size:2.5rem;
+        }
+
+        .hero h2{
+            font-size:1rem;
+        }
+
+        nav a{
+            margin:0 8px;
+            font-size:0.9rem;
+        }
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>DEVANANDA SHYMON</h1>
+
+```
+<h2>
+    B.Tech Computer Science Student |
+    Sree Narayana Gurukulam College Of Engineering
+</h2>
+
+<a href="#contact" class="contact-btn">Contact Me</a>
+```
+
+</section>
+
+<section id="about">
+    <h2>ABOUT ME</h2>
+
+```
+<p>
+    Hi, I'm Devananda Shymon, a Computer Science Engineering student at
+    Sree Narayana Gurukulam College of Engineering. I'm passionate about
+    software development and technology.
+</p>
+```
+
+</section>
+
+<section id="skills">
+    <h2>SKILLS</h2>
+
+```
+<div class="skills">
+    <div class="skill"><strong>Python</strong></div>
+    <div class="skill"><strong>Java</strong></div>
+    <div class="skill"><strong>GitHub</strong></div>
+    <div class="skill"><strong>Problem Solving</strong></div>
+</div>
+```
+
+</section>
+
+<section id="projects">
+    <h2>PROJECTS</h2>
+
+```
+<div class="project-card">
+    <strong>1. Event Management System</strong>
+</div>
+
+<div class="project-card">
+    <strong>2. Food Delivery Management System</strong>
+</div>
+
+<div class="project-card">
+    <strong>3. Dark Web Breach Monitor</strong>
+</div>
+```
+
+</section>
+
+<section id="education">
+    <h2>EDUCATION</h2>
+
+```
+<div class="education-box">
+    <p><strong>Sree Narayana Gurukulam College of Engineering</strong></p>
+    <p>B.Tech Computer Science Engineering</p>
+    <p>2024 - 2028</p>
+</div>
+```
+
+</section>
+
+<section id="achievements">
+    <h2>ACHIEVEMENTS</h2>
+
+```
+<p>
+    Add your certifications, hackathons, workshops, coding contests,
+    internships, or academic achievements here.
+</p>
+```
+
+</section>
+
+<section id="contact">
+    <h2>CONTACT</h2>
+
+```
+<div class="contact-box">
+    <p><strong>Email:</strong> devanandashymon7@gmail.com</p>
+    <br>
+
+    <p><strong>GitHub:</strong>
+    https://github.com/DevanandaShymon</p>
+    <br>
+
+    <p><strong>LinkedIn:</strong>
+    https://www.linkedin.com/in/devananda-shymon-6b5b14332/</p>
+    <br>
+
+    <p><strong>Phone:</strong> 8848446912</p>
+</div>
+```
+
+</section>
+
+<footer>
+    © 2026 DEVANANDA SHYMON | Portfolio Website
+</footer>
+
+</body>
+</html>
